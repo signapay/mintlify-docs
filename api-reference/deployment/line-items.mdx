@@ -1,0 +1,18 @@
+---
+title: "Line Items Overview"
+description: "Manage the individual devices on a deployment order and provision them"
+---
+
+Each line item is one device on a deployment order. Line items carry the file build configuration, and are provisioned once a serialized inventory unit and VAR sheet are attached to them.
+
+## What's included
+
+| Endpoint | Description |
+| --- | --- |
+| [List line items](/api-reference/deployment/list-deployment-order-line-items) | Retrieve a paginated list of line items on a deployment order |
+| [Create line item](/api-reference/deployment/create-deployment-order-line-item) | Add a line item to a deployment order |
+| [Get line item](/api-reference/deployment/get-deployment-order-line-item) | Retrieve a single deployment order line item |
+| [Update line item](/api-reference/deployment/update-deployment-order-line-item) | Update an existing deployment order line item |
+| [Delete line item](/api-reference/deployment/delete-deployment-order-line-item) | Remove a line item from a deployment order |
+| [Provision line item device](/api-reference/deployment/provision-deployment-order-line-item-device) | Assign a serial, upsert the VAR sheet and equipment, and link them to the line item |
+| [Board and provision line item](/api-reference/deployment/board-and-provision-deployment-order-line-item) | Board the merchant on the model's provisioning workflow and provision the device |

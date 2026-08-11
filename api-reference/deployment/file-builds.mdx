@@ -1,0 +1,15 @@
+---
+title: "File Builds Overview"
+description: "Configure the file build applied to a deployment order line item"
+---
+
+The file build is the terminal configuration written to a device: card acceptance, gateway, and PIN Debit settings. A configuration without PIN Debit clears the merchant ABA number and settlement agent from the line item's VAR sheet, which only a PIN Debit unit may carry.
+
+## What's included
+
+| Endpoint | Description |
+| --- | --- |
+| [Get file build](/api-reference/deployment/get-deployment-file-build) | Retrieve the file build configuration for a line item |
+| [Create file build](/api-reference/deployment/create-deployment-file-build) | Create the file build configuration for a line item |
+| [Update file build](/api-reference/deployment/update-deployment-file-build) | Update the file build configuration for a line item |
+| [Delete file build](/api-reference/deployment/delete-deployment-file-build) | Delete the file build configuration for a line item |
