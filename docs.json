@@ -101,6 +101,13 @@
             ]
           },
           {
+            "group": "Boarding Status",
+            "pages": [
+              "api-reference/leads/boarding-status",
+              "api-reference/leads/get-lead-boarding-status"
+            ]
+          },
+          {
             "group": "Clear",
             "pages": [
               "api-reference/leads/clear",
@@ -181,6 +188,7 @@
               "api-reference/leads/overview",
               "api-reference/leads/list-leads",
               "api-reference/leads/create-lead",
+              "api-reference/leads/create-sub-iso-application",
               "api-reference/leads/get-lead",
               "api-reference/leads/update-lead",
               "api-reference/leads/delete-lead",
@@ -190,7 +198,10 @@
               "api-reference/leads/get-lead-service-acceptance",
               "api-reference/leads/update-lead-service-acceptance",
               "api-reference/leads/submit-lead-for-review",
-              "api-reference/leads/transition-lead-status"
+              "api-reference/leads/transition-lead-status",
+              "api-reference/leads/assign-underwriter-to-self",
+              "api-reference/leads/approve-sub-iso-application",
+              "api-reference/leads/get-lead-maintenance-capability"
             ]
           },
           {
@@ -241,7 +252,127 @@
             "pages": [
               "api-reference/leads/signing",
               "api-reference/leads/create-signing-session",
-              "api-reference/leads/verify-signing-token"
+              "api-reference/leads/verify-signing-token",
+              "api-reference/leads/resend-application-signature",
+              "api-reference/leads/generate-printable-mpa"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Deployments",
+        "icon": "truck",
+        "pages": [
+          "api-reference/deployments/index",
+          {
+            "group": "Devices",
+            "pages": [
+              "api-reference/deployments/equipment",
+              "api-reference/deployments/list-deployment-equipment",
+              "api-reference/deployments/create-deployment-equipment",
+              "api-reference/deployments/get-deployment-equipment",
+              "api-reference/deployments/update-deployment-equipment",
+              "api-reference/deployments/delete-deployment-equipment"
+            ]
+          },
+          {
+            "group": "Events",
+            "pages": [
+              "api-reference/deployments/events",
+              "api-reference/deployments/list-deployment-order-events",
+              "api-reference/deployments/get-deployment-order-event"
+            ]
+          },
+          {
+            "group": "File Builds",
+            "pages": [
+              "api-reference/deployments/file-builds",
+              "api-reference/deployments/get-file-build",
+              "api-reference/deployments/create-file-build",
+              "api-reference/deployments/update-file-build",
+              "api-reference/deployments/delete-file-build"
+            ]
+          },
+          {
+            "group": "Inventory Units",
+            "pages": [
+              "api-reference/deployments/inventory-units",
+              "api-reference/deployments/list-deployment-inventory-units",
+              "api-reference/deployments/create-deployment-inventory-unit",
+              "api-reference/deployments/get-deployment-inventory-unit",
+              "api-reference/deployments/update-deployment-inventory-unit",
+              "api-reference/deployments/delete-deployment-inventory-unit"
+            ]
+          },
+          {
+            "group": "Line Items",
+            "pages": [
+              "api-reference/deployments/line-items",
+              "api-reference/deployments/list-deployment-order-line-items",
+              "api-reference/deployments/create-deployment-order-line-item",
+              "api-reference/deployments/get-deployment-order-line-item",
+              "api-reference/deployments/update-deployment-order-line-item",
+              "api-reference/deployments/delete-deployment-order-line-item",
+              "api-reference/deployments/provision-line-item-device",
+              "api-reference/deployments/board-and-provision-line-item-device",
+              "api-reference/deployments/push-line-item-device-parameters",
+              "api-reference/deployments/mint-line-item-var-sheet"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api-reference/deployments/models",
+              "api-reference/deployments/list-deployment-models",
+              "api-reference/deployments/get-deployment-model",
+              "api-reference/deployments/list-deployment-order-type-equipment-models",
+              "api-reference/deployments/get-deployment-order-type-equipment-model"
+            ]
+          },
+          {
+            "group": "Orders",
+            "pages": [
+              "api-reference/deployments/orders",
+              "api-reference/deployments/list-deployment-orders",
+              "api-reference/deployments/create-deployment-order",
+              "api-reference/deployments/get-deployment-order",
+              "api-reference/deployments/update-deployment-order",
+              "api-reference/deployments/delete-deployment-order"
+            ]
+          },
+          {
+            "group": "Shipment Line Items",
+            "pages": [
+              "api-reference/deployments/shipment-line-items",
+              "api-reference/deployments/list-deployment-shipment-line-items",
+              "api-reference/deployments/create-deployment-shipment-line-item",
+              "api-reference/deployments/get-deployment-shipment-line-item",
+              "api-reference/deployments/update-deployment-shipment-line-item",
+              "api-reference/deployments/delete-deployment-shipment-line-item"
+            ]
+          },
+          {
+            "group": "Shipments",
+            "pages": [
+              "api-reference/deployments/shipments",
+              "api-reference/deployments/list-deployment-shipments",
+              "api-reference/deployments/create-deployment-shipment",
+              "api-reference/deployments/get-deployment-shipment",
+              "api-reference/deployments/update-deployment-shipment",
+              "api-reference/deployments/delete-deployment-shipment",
+              "api-reference/deployments/get-deployment-shipment-rates",
+              "api-reference/deployments/purchase-deployment-shipment-label",
+              "api-reference/deployments/void-deployment-shipment-label",
+              "api-reference/deployments/cancel-deployment-shipment"
+            ]
+          },
+          {
+            "group": "VAR Sheets",
+            "pages": [
+              "api-reference/deployments/var-sheets",
+              "api-reference/deployments/list-deployment-var-sheets",
+              "api-reference/deployments/create-deployment-var-sheet",
+              "api-reference/deployments/get-deployment-var-sheet"
             ]
           }
         ]
@@ -298,7 +429,10 @@
               "api-reference/merchants/get-merchant-equipment-order-file-build-type",
               "api-reference/merchants/create-merchant-equipment-order-file-build-type",
               "api-reference/merchants/update-merchant-equipment-order-file-build-type",
-              "api-reference/merchants/delete-merchant-equipment-order-file-build-type"
+              "api-reference/merchants/delete-merchant-equipment-order-file-build-type",
+              "api-reference/merchants/list-merchant-deployment-var-sheets",
+              "api-reference/merchants/get-merchant-deployment-var-sheet",
+              "api-reference/merchants/download-merchant-deployment-var-sheet"
             ]
           },
           {
@@ -311,6 +445,15 @@
             ]
           },
           {
+            "group": "Maintenance",
+            "pages": [
+              "api-reference/merchants/maintenance",
+              "api-reference/merchants/get-merchant-maintenance-capability",
+              "api-reference/merchants/validate-merchant-maintenance",
+              "api-reference/merchants/maintain-merchant"
+            ]
+          },
+          {
             "group": "Merchants",
             "pages": [
               "api-reference/merchants/overview",
@@ -319,6 +462,7 @@
               "api-reference/merchants/update-merchant",
               "api-reference/merchants/decrypt-merchant",
               "api-reference/merchants/get-merchant-mid",
+              "api-reference/merchants/list-merchant-mids",
               "api-reference/merchants/update-merchant-risk-profile",
               "api-reference/merchants/get-merchant-service-acceptance",
               "api-reference/merchants/update-merchant-service-acceptance",
@@ -616,6 +760,13 @@
             ]
           },
           {
+            "group": "Departments",
+            "pages": [
+              "api-reference/tickets/departments",
+              "api-reference/tickets/list-ticket-departments"
+            ]
+          },
+          {
             "group": "Documents",
             "pages": [
               "api-reference/tickets/documents",
@@ -661,7 +812,10 @@
               "api-reference/tickets/watchers",
               "api-reference/tickets/list-ticket-watchers",
               "api-reference/tickets/add-ticket-watcher",
-              "api-reference/tickets/remove-ticket-watcher"
+              "api-reference/tickets/remove-ticket-watcher",
+              "api-reference/tickets/list-ticket-client-watchers",
+              "api-reference/tickets/add-ticket-client-watcher",
+              "api-reference/tickets/remove-ticket-client-watcher"
             ]
           }
         ]

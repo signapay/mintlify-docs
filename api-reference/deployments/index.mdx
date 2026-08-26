@@ -1,0 +1,41 @@
+---
+title: "Overview"
+description: "Fulfill, provision, and ship the equipment a merchant boards with"
+---
+
+Deployment endpoints cover everything that happens to physical equipment after an application is approved: the order, the devices on it, the file build each device is programmed with, the VAR sheet that identifies it to the processor, and the shipment that gets it to the merchant.
+
+An order carries **line items** — one per device. Each line item is configured by a **file build**, provisioned against a device workflow, and identified by a **VAR sheet**. Once provisioned, line items are grouped into **shipments** that quote carrier rates, buy labels, and track delivery. Every step is recorded on the order's **event** timeline.
+
+<CardGroup cols={3}>
+  <Card title="Orders" icon="clipboard-list" href="/api-reference/deployments/orders">
+    Create and manage deployment orders for a lead, client, or merchant.
+  </Card>
+  <Card title="Line Items" icon="monitor" href="/api-reference/deployments/line-items">
+    Add devices to an order, then provision them and mint their VAR sheets.
+  </Card>
+  <Card title="File Builds" icon="sliders-horizontal" href="/api-reference/deployments/file-builds">
+    Configure how a device is programmed, including PIN Debit.
+  </Card>
+  <Card title="Shipments" icon="truck" href="/api-reference/deployments/shipments">
+    Quote carrier rates, purchase and void labels, and cancel shipments.
+  </Card>
+  <Card title="Shipment Line Items" icon="package" href="/api-reference/deployments/shipment-line-items">
+    Choose which devices travel in which shipment.
+  </Card>
+  <Card title="Events" icon="history" href="/api-reference/deployments/events">
+    Read the timeline of everything that happened to an order.
+  </Card>
+  <Card title="VAR Sheets" icon="file-text" href="/api-reference/deployments/var-sheets">
+    List, create, and retrieve the VAR sheets that identify deployed terminals.
+  </Card>
+  <Card title="Devices" icon="tablet" href="/api-reference/deployments/equipment">
+    Manage the merchant-facing device records created by provisioning.
+  </Card>
+  <Card title="Inventory Units" icon="boxes" href="/api-reference/deployments/inventory-units">
+    Track serialized stock available to assign to a line item.
+  </Card>
+  <Card title="Models" icon="book" href="/api-reference/deployments/models">
+    Browse the equipment catalog and which models each order type may offer.
+  </Card>
+</CardGroup>

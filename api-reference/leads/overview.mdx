@@ -18,11 +18,16 @@ Applications move through a configurable pipeline of statuses:
 | --- | --- |
 | [List applications](/api-reference/leads/list-leads) | Retrieve a paginated list of applications |
 | [Create application](/api-reference/leads/create-lead) | Create a new merchant application |
+| [Create Sub ISO application](/api-reference/leads/create-sub-iso-application) | Create a new Sub ISO application as a partner lead |
 | [Get application](/api-reference/leads/get-lead) | Retrieve a single application by ID |
 | [Update application](/api-reference/leads/update-lead) | Update an existing application record |
 | [Delete application](/api-reference/leads/delete-lead) | Permanently delete an application record |
 | [Transition status](/api-reference/leads/transition-lead-status) | Move an application to a new status in the pipeline |
 | [Submit for review](/api-reference/leads/submit-lead-for-review) | Submit an application for underwriting or compliance review |
+| [Assign underwriter to self](/api-reference/leads/assign-underwriter-to-self) | Claim the application as the calling underwriter |
+| [Approve Sub ISO application](/api-reference/leads/approve-sub-iso-application) | Approve a Sub ISO application and board it as a partner |
+| [Maintenance capability](/api-reference/leads/get-lead-maintenance-capability) | Check which fields the processor will let PayHub change once boarded |
+| [Get boarding status](/api-reference/leads/get-lead-boarding-status) | Track the progress of a merchant board for the application |
 | [Get MID](/api-reference/leads/get-lead-mid) | Retrieve the assigned merchant identifier once boarding is complete |
 | [Update risk profile](/api-reference/leads/update-lead-risk-profile) | Update the application's risk classification |
 | [Get service acceptance](/api-reference/leads/get-lead-service-acceptance) | Retrieve service terms acceptance status |
