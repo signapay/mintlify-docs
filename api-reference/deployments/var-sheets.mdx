@@ -1,0 +1,14 @@
+---
+title: "VAR Sheets Overview"
+description: "The VAR sheets that identify deployed terminals to the processor"
+---
+
+A VAR sheet carries the identifiers a terminal needs to reach the processor — V-number, store and terminal numbers, agent, and chain. Provisioning a line item writes one automatically; these endpoints read and create them directly.
+
+| Endpoint | Description |
+| --- | --- |
+| [List VAR sheets](/api-reference/deployments/list-deployment-var-sheets) | Retrieve a paginated list of deployment VAR sheets |
+| [Create VAR sheet](/api-reference/deployments/create-deployment-var-sheet) | Create a deployment VAR sheet |
+| [Get VAR sheet](/api-reference/deployments/get-deployment-var-sheet) | Retrieve a single deployment VAR sheet |
+
+To obtain a **new** terminal from TSYS for a merchant that has already boarded, use [Mint VAR sheet](/api-reference/deployments/mint-line-item-var-sheet) on the line item rather than creating a sheet by hand. Merchant-scoped copies are available under [Merchants](/api-reference/merchants/list-merchant-deployment-var-sheets).

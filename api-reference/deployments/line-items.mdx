@@ -1,0 +1,29 @@
+---
+title: "Line Items Overview"
+description: "Add devices to a deployment order, then provision them"
+---
+
+Each line item on a deployment order represents one device. Line items are created and configured first, then provisioned — provisioning assigns a serial from inventory, writes the VAR sheet and equipment record, and stores the vendor terminal id the gateway returns.
+
+## Managing line items
+
+| Endpoint | Description |
+| --- | --- |
+| [List line items](/api-reference/deployments/list-deployment-order-line-items) | Retrieve all line items on a deployment order |
+| [Create line item](/api-reference/deployments/create-deployment-order-line-item) | Add a line item to a deployment order |
+| [Get line item](/api-reference/deployments/get-deployment-order-line-item) | Retrieve a single line item |
+| [Update line item](/api-reference/deployments/update-deployment-order-line-item) | Update a line item |
+| [Delete line item](/api-reference/deployments/delete-deployment-order-line-item) | Remove a line item from an order |
+
+## Provisioning
+
+| Endpoint | Description |
+| --- | --- |
+| [Save device](/api-reference/deployments/provision-line-item-device) | Assign the serial, VAR sheet, and equipment record in one transaction |
+| [Board and provision](/api-reference/deployments/board-and-provision-line-item-device) | Board the merchant on the model's workflow and provision the device |
+| [Push parameters](/api-reference/deployments/push-line-item-device-parameters) | Re-push a provisioned device's parameters and POS menu to its gateway |
+| [Mint VAR sheet](/api-reference/deployments/mint-line-item-var-sheet) | Ask TSYS for a new terminal on an already-boarded merchant |
+
+<Note>
+  Provisioning a device is not the same as re-pushing its parameters. Use [Board and provision](/api-reference/deployments/board-and-provision-line-item-device) for a device that has not been activated yet, and [Push parameters](/api-reference/deployments/push-line-item-device-parameters) as the retry path when activation succeeded but the parameter push did not.
+</Note>

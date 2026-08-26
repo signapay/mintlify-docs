@@ -1,0 +1,16 @@
+---
+title: "Maintenance Overview"
+description: "Change a boarded merchant's details at the processor that holds it"
+---
+
+Maintenance changes a merchant's record at the processor it was boarded with. Not every processor exposes a maintenance interface, and those that do accept only some fields — so check capability first, validate the change while the user is still typing, and apply it last.
+
+| Endpoint | Description |
+| --- | --- |
+| [Maintenance capability](/api-reference/merchants/get-merchant-maintenance-capability) | Check whether this merchant can be changed, and which fields |
+| [Validate change](/api-reference/merchants/validate-merchant-maintenance) | Check a proposed change against the processor's rules without sending it |
+| [Apply change](/api-reference/merchants/maintain-merchant) | Apply the change at the processor and read it back to confirm |
+
+<Note>
+  Applying a change returns the fields that **actually** changed, which is not necessarily what was asked for. Compare the response against your request rather than assuming success.
+</Note>
