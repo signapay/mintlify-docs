@@ -101,6 +101,13 @@
             ]
           },
           {
+            "group": "Boarding Status",
+            "pages": [
+              "api-reference/leads/boarding-status",
+              "api-reference/leads/get-lead-boarding-status"
+            ]
+          },
+          {
             "group": "Clear",
             "pages": [
               "api-reference/leads/clear",
